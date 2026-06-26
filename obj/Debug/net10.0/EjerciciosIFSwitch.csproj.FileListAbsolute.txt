@@ -1,0 +1,14 @@
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\bin\Debug\net10.0\EjerciciosIFSwitch.exe
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\bin\Debug\net10.0\EjerciciosIFSwitch.deps.json
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\bin\Debug\net10.0\EjerciciosIFSwitch.runtimeconfig.json
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\bin\Debug\net10.0\EjerciciosIFSwitch.dll
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\bin\Debug\net10.0\EjerciciosIFSwitch.pdb
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\EjerciciosIFSwitch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\EjerciciosIFSwitch.AssemblyInfoInputs.cache
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\EjerciciosIFSwitch.AssemblyInfo.cs
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\EjerciciosIFSwitch.csproj.CoreCompileInputs.cache
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\EjerciciosIFSwitch.dll
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\refint\EjerciciosIFSwitch.dll
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\EjerciciosIFSwitch.pdb
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\EjerciciosIFSwitch.genruntimeconfig.cache
+C:\Users\Alex\Desktop\EjerciciosIFSwitch\obj\Debug\net10.0\ref\EjerciciosIFSwitch.dll
